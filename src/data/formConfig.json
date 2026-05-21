@@ -1,0 +1,73 @@
+{
+  "title": "Formulário de Cadastro",
+  "fields": [
+    {
+      "id": "nome",
+      "label": "Nome Completo",
+      "type": "text",
+      "placeholder": "Digite seu nome completo",
+      "required": true
+    },
+    {
+      "id": "email",
+      "label": "E-mail",
+      "type": "email",
+      "placeholder": "Digite seu e-mail",
+      "required": true
+    },
+    {
+      "id": "senha",
+      "label": "Senha",
+      "type": "password",
+      "placeholder": "Mínimo 6 caracteres",
+      "required": true
+    },
+    {
+      "id": "idade",
+      "label": "Idade",
+      "type": "number",
+      "placeholder": "Digite sua idade",
+      "required": true
+    },
+    {
+      "id": "bio",
+      "label": "Biografia",
+      "type": "multiline",
+      "placeholder": "Fale um pouco sobre você...",
+      "required": false
+    },
+    {
+      "id": "estado",
+      "label": "Estado",
+      "type": "select",
+      "options": ["São Paulo", "Rio de Janeiro", "Minas Gerais", "Rio Grande do Sul", "Paraná", "Bahia", "Ceará", "Pernambuco", "Goiás", "Outros"],
+      "required": true
+    },
+    {
+      "id": "genero",
+      "label": "Gênero",
+      "type": "radio",
+      "options": ["Masculino", "Feminino", "Não-binário", "Prefiro não informar"],
+      "required": true
+    },
+    {
+      "id": "interesses",
+      "label": "Interesses",
+      "type": "checkbox",
+      "options": ["Tecnologia", "Esportes", "Arte", "Música", "Leitura", "Viagens"],
+      "required": false
+    },
+    {
+      "id": "notificacoes",
+      "label": "Receber Notificações",
+      "type": "switch",
+      "required": false
+    },
+    {
+      "id": "nascimento",
+      "label": "Data de Nascimento",
+      "type": "date",
+      "required": true
+    }
+  ]
+}
